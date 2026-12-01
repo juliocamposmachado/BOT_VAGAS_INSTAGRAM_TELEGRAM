@@ -1,0 +1,11 @@
+[
+  {
+    "id": "PUBLICACAO001",
+    "perfil": "employerrhjaraguadosul",
+    "data": "2026-12-01",
+    "legenda": "Exemplo de descrição de uma vaga de emprego.",
+    "post_url": "https://www.instagram.com/p/EXEMPLO/",
+    "image_url": "https://exemplo.com/imagem.jpg",
+    "tipo": "IMAGE"
+  }
+]
